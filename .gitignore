@@ -1,0 +1,28 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# bkit internal files
+.bkit/
+
+# Node modules (if added later)
+node_modules/
+npm-debug.log*
+
+# Build output (if added later)
+dist/
+build/
+.next/
+out/
